@@ -1,0 +1,2042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULS America - Complete AI & Digital Transformation Strategy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #000000;
+            color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Deep Blue & Black Animated Background */
+        .animated-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: #000000;
+            overflow: hidden;
+        }
+
+        .animated-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 200%;
+            height: 200%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(0, 50, 120, 0.4) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 30, 80, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(0, 70, 150, 0.2) 0%, transparent 50%),
+                linear-gradient(135deg, #000000 0%, #001133 25%, #000000 50%, #000a1a 75%, #000000 100%);
+            animation: deepMorphing 25s ease-in-out infinite;
+            transform: translateZ(0);
+        }
+
+        @keyframes deepMorphing {
+            0%, 100% { 
+                transform: rotate(0deg) scale(1) translateZ(0);
+                filter: hue-rotate(0deg);
+            }
+            25% { 
+                transform: rotate(90deg) scale(1.1) translateZ(0);
+                filter: hue-rotate(90deg);
+            }
+            50% { 
+                transform: rotate(180deg) scale(0.9) translateZ(0);
+                filter: hue-rotate(180deg);
+            }
+            75% { 
+                transform: rotate(270deg) scale(1.05) translateZ(0);
+                filter: hue-rotate(270deg);
+            }
+        }
+
+        /* Enhanced 3D Header */
+        .header {
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 25px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid #0066cc;
+            box-shadow: 0 10px 50px rgba(0, 102, 204, 0.3);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 36px;
+            font-weight: 900;
+            color: #ffffff;
+            text-decoration: none;
+            text-shadow: 
+                0 0 15px rgba(0, 102, 204, 0.8),
+                0 0 30px rgba(0, 102, 204, 0.5),
+                0 0 60px rgba(0, 102, 204, 0.3);
+            letter-spacing: 3px;
+            transform: perspective(1000px) rotateY(-15deg);
+            transition: all 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: perspective(1000px) rotateY(0deg) scale(1.1);
+            text-shadow: 
+                0 0 25px rgba(0, 102, 204, 1),
+                0 0 50px rgba(0, 102, 204, 0.7),
+                0 0 100px rgba(0, 102, 204, 0.5);
+        }
+
+        .leadership {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .leader {
+            text-align: center;
+            padding: 15px 25px;
+            border: 3px solid #0066cc;
+            border-radius: 15px;
+            background: 
+                linear-gradient(135deg, rgba(0, 102, 204, 0.2), rgba(0, 50, 120, 0.1));
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            transform: perspective(1000px) rotateX(10deg);
+            box-shadow: 
+                0 10px 30px rgba(0, 102, 204, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+
+        .leader:hover {
+            background: 
+                linear-gradient(135deg, rgba(0, 102, 204, 0.4), rgba(0, 50, 120, 0.2));
+            transform: perspective(1000px) rotateX(0deg) translateY(-5px);
+            box-shadow: 
+                0 20px 40px rgba(0, 102, 204, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.4);
+        }
+
+        .leader-name {
+            font-weight: bold;
+            font-size: 20px;
+            color: #ffffff;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .leader-title {
+            font-size: 16px;
+            color: #99ccff;
+            margin-top: 6px;
+        }
+
+        /* Enhanced 3D Hero Section */
+        .hero {
+            padding: 140px 0;
+            text-align: center;
+            position: relative;
+            background: 
+                linear-gradient(135deg, rgba(0,0,0,0.95), rgba(0,20,40,0.95)),
+                radial-gradient(circle at center, rgba(0, 102, 204, 0.2) 0%, transparent 70%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    90deg,
+                    transparent 0px,
+                    rgba(0, 102, 204, 0.1) 1px,
+                    transparent 2px,
+                    transparent 60px
+                ),
+                repeating-linear-gradient(
+                    0deg,
+                    transparent 0px,
+                    rgba(0, 102, 204, 0.1) 1px,
+                    transparent 2px,
+                    transparent 60px
+                );
+            animation: heroGridMove 20s linear infinite;
+        }
+
+        @keyframes heroGridMove {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(60px, 60px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            margin-bottom: 40px;
+            font-weight: 900;
+            text-shadow: 
+                0 0 20px rgba(0, 102, 204, 0.8),
+                0 0 40px rgba(0, 102, 204, 0.4),
+                0 0 80px rgba(0, 102, 204, 0.2);
+            line-height: 1.2;
+            transform: perspective(1000px) rotateX(15deg);
+            background: linear-gradient(45deg, #ffffff, #99ccff, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 2rem;
+            margin-bottom: 50px;
+            color: #cccccc;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 300;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Enhanced 3D Buttons */
+        .cta-buttons {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .cta-button {
+            background: 
+                linear-gradient(45deg, #0066cc, #004499),
+                radial-gradient(circle at top left, rgba(255, 255, 255, 0.3), transparent);
+            color: #ffffff;
+            padding: 22px 60px;
+            text-decoration: none;
+            border-radius: 60px;
+            font-weight: bold;
+            font-size: 20px;
+            display: inline-block;
+            transition: all 0.3s ease;
+            border: 3px solid #0066cc;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transform: perspective(1000px) rotateX(10deg);
+            box-shadow: 
+                0 15px 30px rgba(0, 102, 204, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: perspective(1000px) rotateX(0deg) translateY(-8px) scale(1.05);
+            box-shadow: 
+                0 25px 50px rgba(0, 102, 204, 0.7),
+                inset 0 1px 0 rgba(255, 255, 255, 0.5);
+            background: 
+                linear-gradient(45deg, #0080ff, #0066cc),
+                radial-gradient(circle at top left, rgba(255, 255, 255, 0.4), transparent);
+        }
+
+        .cta-secondary {
+            background: 
+                linear-gradient(45deg, transparent, rgba(0, 102, 204, 0.2));
+            color: #ffffff;
+            border: 3px solid #0066cc;
+        }
+
+        .cta-secondary:hover {
+            background: 
+                linear-gradient(45deg, rgba(0, 102, 204, 0.2), rgba(0, 102, 204, 0.3));
+            color: #ffffff;
+        }
+
+        /* Enhanced 3D Stats Section - Deep Black Theme */
+        .stats {
+            padding: 120px 0;
+            background: 
+                linear-gradient(135deg, #000000, #001133),
+                radial-gradient(circle at 30% 70%, rgba(0, 102, 204, 0.2) 0%, transparent 50%);
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    45deg,
+                    transparent 0px,
+                    rgba(0, 102, 204, 0.1) 1px,
+                    transparent 2px,
+                    transparent 80px
+                );
+            animation: statsPattern 30s linear infinite;
+        }
+
+        @keyframes statsPattern {
+            0% { transform: translateX(0) translateY(0); }
+            100% { transform: translateX(80px) translateY(80px); }
+        }
+
+        .stats-title {
+            text-align: center;
+            font-size: 3.5rem;
+            margin-bottom: 80px;
+            font-weight: 900;
+            color: #ffffff;
+            text-shadow: 
+                0 0 20px rgba(0, 102, 204, 0.8),
+                0 0 40px rgba(0, 102, 204, 0.4),
+                0 4px 15px rgba(0, 0, 0, 0.5);
+            transform: perspective(1000px) rotateX(15deg);
+            position: relative;
+            z-index: 2;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 60px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .stat-item {
+            padding: 50px 25px;
+            border-radius: 25px;
+            background: 
+                linear-gradient(135deg, #001133, #002244),
+                radial-gradient(circle at top right, rgba(0, 102, 204, 0.3) 0%, transparent 50%);
+            border: 4px solid #0066cc;
+            transition: all 0.4s ease;
+            transform: perspective(1000px) rotateY(5deg) rotateX(5deg);
+            box-shadow: 
+                0 20px 40px rgba(0, 102, 204, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-item:hover {
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(-15px) scale(1.05);
+            box-shadow: 
+                0 30px 60px rgba(0, 102, 204, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+
+        .stat-item h3 {
+            font-size: 4.5rem;
+            margin-bottom: 20px;
+            color: #0099ff;
+            font-weight: 900;
+            text-shadow: 
+                0 0 15px rgba(0, 153, 255, 0.8),
+                0 2px 10px rgba(0, 102, 204, 0.5);
+        }
+
+        .stat-item p {
+            font-size: 1.4rem;
+            color: #99ccff;
+            font-weight: 600;
+        }
+
+        /* Enhanced 3D Digital Crisis Section */
+        .digital-crisis {
+            padding: 140px 0;
+            background: 
+                linear-gradient(135deg, #000000, #001133),
+                radial-gradient(ellipse at center, rgba(0, 102, 204, 0.2) 0%, transparent 70%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .digital-crisis::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-conic-gradient(
+                    from 0deg at 50% 50%,
+                    transparent 0deg,
+                    rgba(0, 102, 204, 0.1) 45deg,
+                    transparent 90deg
+                );
+            animation: rotateBlueBackground 40s linear infinite;
+        }
+
+        @keyframes rotateBlueBackground {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .crisis-content {
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .crisis-title {
+            font-size: 4rem;
+            color: #0099ff;
+            margin-bottom: 50px;
+            font-weight: 900;
+            text-shadow: 
+                0 0 20px rgba(0, 153, 255, 0.8),
+                0 0 40px rgba(0, 153, 255, 0.4),
+                0 4px 15px rgba(0, 0, 0, 0.5);
+            transform: perspective(1000px) rotateX(10deg);
+        }
+
+        .crisis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 50px;
+            margin-top: 80px;
+        }
+
+        .crisis-card {
+            background: 
+                linear-gradient(135deg, #001133, #000a1a),
+                radial-gradient(circle at top right, rgba(0, 102, 204, 0.3) 0%, transparent 50%);
+            border: 3px solid #0066cc;
+            border-radius: 25px;
+            padding: 50px;
+            text-align: left;
+            transform: perspective(1000px) rotateY(5deg) rotateX(5deg);
+            transition: all 0.4s ease;
+            box-shadow: 
+                0 20px 50px rgba(0, 102, 204, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .crisis-card:hover {
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(-10px);
+            box-shadow: 
+                0 30px 70px rgba(0, 102, 204, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+
+        .crisis-card h3 {
+            color: #0099ff;
+            font-size: 2rem;
+            margin-bottom: 25px;
+            font-weight: bold;
+            text-shadow: 0 2px 10px rgba(0, 153, 255, 0.5);
+        }
+
+        .crisis-list {
+            list-style: none;
+        }
+
+        .crisis-list li {
+            margin: 18px 0;
+            padding-left: 35px;
+            position: relative;
+            font-size: 1.2rem;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .crisis-list li::before {
+            content: '❌';
+            position: absolute;
+            left: 0;
+            color: #0099ff;
+            font-size: 1.3rem;
+            filter: drop-shadow(0 0 8px rgba(0, 153, 255, 0.8));
+        }
+
+        /* Enhanced 3D Marketing Crisis */
+        .marketing-crisis {
+            padding: 140px 0;
+            background: 
+                linear-gradient(135deg, #000000, #001a33),
+                radial-gradient(circle at 25% 75%, rgba(0, 50, 120, 0.2) 0%, transparent 50%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .marketing-crisis::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(45deg, transparent 48%, rgba(0, 102, 204, 0.05) 50%, transparent 52%),
+                linear-gradient(-45deg, transparent 48%, rgba(0, 102, 204, 0.05) 50%, transparent 52%);
+            background-size: 120px 120px;
+            animation: moveBluePattern 25s linear infinite;
+        }
+
+        @keyframes moveBluePattern {
+            0% { background-position: 0 0, 0 0; }
+            100% { background-position: 120px 120px, -120px 120px; }
+        }
+
+        .marketing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+            gap: 70px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .marketing-card {
+            background: 
+                linear-gradient(135deg, #001133, #002244),
+                radial-gradient(circle at bottom left, rgba(0, 102, 204, 0.2) 0%, transparent 50%);
+            border: 4px solid #0066cc;
+            border-radius: 25px;
+            padding: 60px;
+            text-align: center;
+            transform: perspective(1000px) rotateX(10deg) rotateY(5deg);
+            transition: all 0.4s ease;
+            box-shadow: 
+                0 25px 60px rgba(0, 102, 204, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .marketing-card:hover {
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(-15px);
+            box-shadow: 
+                0 35px 80px rgba(0, 102, 204, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+
+        .marketing-icon {
+            font-size: 5rem;
+            margin-bottom: 35px;
+            display: block;
+            filter: drop-shadow(0 0 15px rgba(0, 153, 255, 0.7));
+            animation: iconFloatBlue 4s ease-in-out infinite;
+        }
+
+        @keyframes iconFloatBlue {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(3deg); }
+        }
+
+        .marketing-card h3 {
+            color: #ffffff;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-shadow: 0 2px 15px rgba(0, 102, 204, 0.5);
+        }
+
+        .marketing-problems {
+            list-style: none;
+            text-align: left;
+            margin: 35px 0;
+        }
+
+        .marketing-problems li {
+            margin: 18px 0;
+            padding-left: 35px;
+            position: relative;
+            color: #cccccc;
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+
+        .marketing-problems li::before {
+            content: '⚠️';
+            position: absolute;
+            left: 0;
+            font-size: 1.4rem;
+            filter: drop-shadow(0 0 8px rgba(0, 153, 255, 0.6));
+        }
+
+        /* Enhanced 3D Gap Analysis */
+        .gap-analysis {
+            padding: 140px 0;
+            background: 
+                linear-gradient(135deg, #000000, #000a1a),
+                radial-gradient(ellipse at 60% 40%, rgba(0, 102, 204, 0.15) 0%, transparent 60%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gap-analysis::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 20%, rgba(0, 102, 204, 0.1) 0%, transparent 25%),
+                radial-gradient(circle at 80% 80%, rgba(0, 50, 120, 0.1) 0%, transparent 25%),
+                radial-gradient(circle at 40% 60%, rgba(0, 153, 255, 0.1) 0%, transparent 25%);
+            animation: pulseBlueRadial 18s ease-in-out infinite;
+        }
+
+        @keyframes pulseBlueRadial {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.1); }
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 4rem;
+            margin-bottom: 100px;
+            color: #ffffff;
+            font-weight: 900;
+            text-shadow: 
+                0 0 25px rgba(0, 102, 204, 0.8),
+                0 0 50px rgba(0, 102, 204, 0.4),
+                0 4px 15px rgba(0, 0, 0, 0.5);
+            transform: perspective(1000px) rotateX(15deg);
+            position: relative;
+            z-index: 2;
+        }
+
+        .gap-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 50px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .gap-card {
+            background: 
+                linear-gradient(135deg, #001133, #002244),
+                radial-gradient(circle at top left, rgba(0, 102, 204, 0.2) 0%, transparent 50%);
+            border: 3px solid #0066cc;
+            border-radius: 25px;
+            padding: 50px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            transform: perspective(1000px) rotateX(8deg) rotateY(3deg);
+            box-shadow: 
+                0 20px 50px rgba(0, 0, 0, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .gap-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: 
+                conic-gradient(
+                    from 0deg,
+                    transparent 0deg,
+                    rgba(0, 102, 204, 0.2) 90deg,
+                    transparent 180deg,
+                    rgba(0, 50, 120, 0.15) 270deg,
+                    transparent 360deg
+                );
+            transition: all 0.6s ease;
+            transform: translateX(-100%) rotate(0deg);
+        }
+
+        .gap-card:hover::before {
+            transform: translateX(100%) rotate(180deg);
+        }
+
+        .gap-card:hover {
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(-15px) scale(1.02);
+            box-shadow: 
+                0 30px 70px rgba(0, 0, 0, 0.7),
+                0 0 50px rgba(0, 102, 204, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            border-color: #0099ff;
+        }
+
+        .gap-card h3 {
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+
+        .missing {
+            color: #ff9999;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-shadow: 0 0 10px rgba(255, 153, 153, 0.5);
+        }
+
+        .opportunity {
+            color: #66ccff;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-shadow: 0 0 10px rgba(102, 204, 255, 0.5);
+        }
+
+        /* AI Solutions - Deep Black Theme */
+        .ai-solutions {
+            padding: 140px 0;
+            background: 
+                linear-gradient(135deg, #000000, #001133),
+                radial-gradient(ellipse at 30% 70%, rgba(0, 102, 204, 0.1) 0%, transparent 50%);
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ai-solutions::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    0deg,
+                    transparent 0px,
+                    rgba(0, 102, 204, 0.05) 1px,
+                    transparent 2px,
+                    transparent 70px
+                ),
+                repeating-linear-gradient(
+                    90deg,
+                    transparent 0px,
+                    rgba(0, 102, 204, 0.05) 1px,
+                    transparent 2px,
+                    transparent 70px
+                );
+            animation: blueGridSlide 30s linear infinite;
+        }
+
+        @keyframes blueGridSlide {
+            0% { background-position: 0 0, 0 0; }
+            100% { background-position: 70px 70px, 70px 70px; }
+        }
+
+        .solutions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .solution-card {
+            background: 
+                linear-gradient(135deg, #001133, #002244),
+                radial-gradient(circle at bottom right, rgba(0, 102, 204, 0.15) 0%, transparent 50%);
+            border: 4px solid #0066cc;
+            border-radius: 25px;
+            padding: 50px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            transform: perspective(1000px) rotateX(8deg) rotateY(-3deg);
+            box-shadow: 
+                0 25px 60px rgba(0, 102, 204, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+        }
+
+        .solution-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(
+                    90deg,
+                    transparent 0%,
+                    rgba(0, 102, 204, 0.2) 50%,
+                    transparent 100%
+                );
+            transition: all 0.6s ease;
+        }
+
+        .solution-card:hover::before {
+            left: 100%;
+        }
+
+        .solution-card h3 {
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-size: 2rem;
+            font-weight: bold;
+            text-shadow: 0 2px 10px rgba(0, 102, 204, 0.5);
+            position: relative;
+            z-index: 2;
+        }
+
+        .roi-badge {
+            background: 
+                linear-gradient(45deg, #0066cc, #0080ff),
+                radial-gradient(circle at top left, rgba(255, 255, 255, 0.3) 0%, transparent 50%);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 
+                0 5px 15px rgba(0, 102, 204, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .features {
+            list-style: none;
+            margin: 30px 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .features li {
+            margin: 15px 0;
+            padding-left: 30px;
+            position: relative;
+            font-size: 1.2rem;
+            color: #99ccff;
+            line-height: 1.6;
+        }
+
+        .features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #0066cc;
+            font-weight: bold;
+            font-size: 1.4rem;
+            filter: drop-shadow(0 0 5px rgba(0, 102, 204, 0.5));
+        }
+
+        .competitor-note {
+            background: 
+                rgba(0, 102, 204, 0.1),
+                linear-gradient(135deg, transparent 0%, rgba(0, 102, 204, 0.05) 100%);
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 25px;
+            font-style: italic;
+            color: #99ccff;
+            border-left: 4px solid #0066cc;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Digital Marketing Solutions - Deep Black Theme */
+        .digital-marketing {
+            padding: 140px 0;
+            background: 
+                linear-gradient(135deg, #000000, #001a33),
+                radial-gradient(circle at 70% 30%, rgba(0, 102, 204, 0.2) 0%, transparent 50%);
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .digital-marketing::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    45deg,
+                    transparent 0px,
+                    rgba(0, 102, 204, 0.08) 1px,
+                    transparent 2px,
+                    transparent 90px
+                );
+            animation: marketingPattern 35s linear infinite;
+        }
+
+        @keyframes marketingPattern {
+            0% { transform: translateX(0) translateY(0); }
+            100% { transform: translateX(90px) translateY(90px); }
+        }
+
+        /* Enhanced 3D Competitor Comparison - Deep Black Theme */
+        .competitor-comparison {
+            padding: 140px 0;
+            background: 
+                linear-gradient(135deg, #000000, #001133),
+                radial-gradient(ellipse at center, rgba(0, 102, 204, 0.25) 0%, transparent 60%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .competitor-comparison::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 30% 30%, rgba(0, 102, 204, 0.15) 0%, transparent 30%),
+                radial-gradient(circle at 70% 70%, rgba(0, 50, 120, 0.15) 0%, transparent 30%);
+            animation: comparisonPulse 20s ease-in-out infinite;
+        }
+
+        @keyframes comparisonPulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.05); }
+        }
+
+        .comparison-table {
+            background: 
+                linear-gradient(135deg, #001133, #002244),
+                radial-gradient(circle at center, rgba(0, 102, 204, 0.2) 0%, transparent 60%);
+            border-radius: 25px;
+            padding: 50px;
+            color: #ffffff;
+            overflow-x: auto;
+            border: 4px solid #0066cc;
+            transform: perspective(1000px) rotateX(5deg);
+            box-shadow: 
+                0 30px 70px rgba(0, 102, 204, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            position: relative;
+            z-index: 2;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1rem;
+        }
+
+        th, td {
+            padding: 25px 20px;
+            text-align: left;
+            border-bottom: 2px solid rgba(0, 102, 204, 0.3);
+        }
+
+        th {
+            background: 
+                linear-gradient(135deg, #0066cc, #0080ff);
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        td {
+            color: #ffffff;
+            font-size: 1.1rem;
+        }
+
+        .has-feature {
+            color: #66ccff;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-shadow: 0 0 8px rgba(102, 204, 255, 0.5);
+        }
+
+        .no-feature {
+            color: #ff9999;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-shadow: 0 0 8px rgba(255, 153, 153, 0.5);
+        }
+
+        .company-highlight {
+            background: 
+                linear-gradient(135deg, rgba(0, 102, 204, 0.3), rgba(0, 102, 204, 0.2)) !important;
+            font-weight: bold;
+            color: #ffffff !important;
+        }
+
+        /* Implementation Strategy */
+        .implementation-strategy {
+            padding: 140px 0;
+            background: 
+                linear-gradient(135deg, #000000, #001133),
+                radial-gradient(ellipse at center, rgba(0, 102, 204, 0.15) 0%, transparent 60%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .implementation-strategy::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 25% 25%, rgba(0, 102, 204, 0.1) 0%, transparent 25%),
+                radial-gradient(circle at 75% 75%, rgba(0, 153, 255, 0.1) 0%, transparent 25%);
+            animation: strategyBreathe 15s ease-in-out infinite;
+        }
+
+        @keyframes strategyBreathe {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.8; }
+        }
+
+        .strategy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 50px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .strategy-card {
+            background: 
+                linear-gradient(135deg, #001133, #002244),
+                radial-gradient(circle at top right, rgba(0, 102, 204, 0.25) 0%, transparent 50%);
+            border: 3px solid #0066cc;
+            border-radius: 25px;
+            padding: 50px;
+            text-align: center;
+            transform: perspective(1000px) rotateX(10deg) rotateY(5deg);
+            transition: all 0.4s ease;
+            box-shadow: 
+                0 25px 60px rgba(0, 102, 204, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .strategy-card:hover {
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(-15px);
+            box-shadow: 
+                0 35px 80px rgba(0, 102, 204, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+
+        .strategy-card h3 {
+            color: #ffffff;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-shadow: 0 2px 10px rgba(0, 102, 204, 0.5);
+        }
+
+        .strategy-priority {
+            font-size: 1.8rem;
+            color: #0099ff;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-shadow: 0 0 15px rgba(0, 153, 255, 0.8);
+        }
+
+        .strategy-period {
+            color: #99ccff;
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .strategy-features {
+            list-style: none;
+            text-align: left;
+        }
+
+        .strategy-features li {
+            margin: 12px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #ffffff;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .strategy-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #0099ff;
+            font-weight: bold;
+            font-size: 1.3rem;
+            filter: drop-shadow(0 0 8px rgba(0, 153, 255, 0.8));
+        }
+
+        /* Implementation Timeline - Deep Black Theme */
+        .timeline {
+            padding: 140px 0;
+            background: 
+                linear-gradient(135deg, #000000, #001133),
+                radial-gradient(circle at 40% 60%, rgba(0, 102, 204, 0.2) 0%, transparent 50%);
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    90deg,
+                    transparent 0px,
+                    rgba(0, 102, 204, 0.08) 1px,
+                    transparent 2px,
+                    transparent 100px
+                );
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 80px;
+            align-items: flex-start;
+            gap: 50px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .timeline-marker {
+            width: 80px;
+            height: 80px;
+            background: 
+                linear-gradient(45deg, #0066cc, #0080ff),
+                radial-gradient(circle at top left, rgba(255, 255, 255, 0.3) 0%, transparent 50%);
+            border-radius: 50%;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 2rem;
+            flex-shrink: 0;
+            border: 4px solid #ffffff;
+            box-shadow: 
+                0 10px 30px rgba(0, 102, 204, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .timeline-content {
+            flex: 1;
+            background: 
+                linear-gradient(135deg, #001133, #002244),
+                radial-gradient(circle at bottom left, rgba(0, 102, 204, 0.25) 0%, transparent 50%);
+            padding: 50px;
+            border-radius: 20px;
+            border: 3px solid #0066cc;
+            transform: perspective(1000px) rotateX(5deg);
+            box-shadow: 
+                0 20px 50px rgba(0, 102, 204, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .timeline-content h3 {
+            margin-bottom: 25px;
+            font-size: 2rem;
+            color: #ffffff;
+            font-weight: bold;
+            text-shadow: 0 2px 10px rgba(0, 102, 204, 0.5);
+        }
+
+        .timeline-content p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #99ccff;
+        }
+
+        /* Enhanced 3D Footer */
+        .footer {
+            background: 
+                linear-gradient(135deg, #000000, #001133),
+                radial-gradient(circle at center, rgba(0, 102, 204, 0.2) 0%, transparent 60%);
+            padding: 100px 0 50px;
+            text-align: center;
+            border-top: 4px solid #0066cc;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    45deg,
+                    transparent 0px,
+                    rgba(0, 102, 204, 0.05) 1px,
+                    transparent 2px,
+                    transparent 150px
+                );
+            animation: footerPattern 40s linear infinite;
+        }
+
+        @keyframes footerPattern {
+            0% { transform: translateX(0) translateY(0); }
+            100% { transform: translateX(150px) translateY(150px); }
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 80px;
+            margin-bottom: 80px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-section {
+            background: 
+                linear-gradient(135deg, rgba(0, 102, 204, 0.1), rgba(0, 50, 120, 0.05)),
+                radial-gradient(circle at center, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+            padding: 40px;
+            border-radius: 20px;
+            border: 2px solid #0066cc;
+            transform: perspective(1000px) rotateX(8deg);
+            transition: all 0.3s ease;
+            box-shadow: 
+                0 15px 40px rgba(0, 102, 204, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-section:hover {
+            transform: perspective(1000px) rotateX(0deg) translateY(-10px);
+            box-shadow: 
+                0 25px 60px rgba(0, 102, 204, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+
+        .footer-section h4 {
+            color: #0099ff;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-shadow: 0 2px 10px rgba(0, 153, 255, 0.5);
+        }
+
+        .footer-section p, .footer-section li {
+            color: #ccccff;
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li::before {
+            content: '▶';
+            color: #0099ff;
+            margin-right: 10px;
+            filter: drop-shadow(0 0 5px rgba(0, 153, 255, 0.5));
+        }
+
+        /* Responsive Design Updates */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 3rem; }
+            .hero-subtitle { font-size: 1.5rem; }
+            .solutions-grid, .gap-grid, .marketing-grid, .strategy-grid { grid-template-columns: 1fr; }
+            .leadership { flex-direction: column; gap: 25px; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+            .timeline-item { flex-direction: column; text-align: center; }
+            .comparison-table { padding: 25px; }
+            th, td { padding: 15px 10px; font-size: 0.95rem; }
+            .section-title { font-size: 2.5rem; }
+            .stats-title { font-size: 2.5rem; }
+            .crisis-title { font-size: 2.5rem; }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero-subtitle { font-size: 1.2rem; }
+            .section-title { font-size: 2rem; }
+            .stat-item h3 { font-size: 3rem; }
+            .solution-card, .gap-card, .crisis-card, .marketing-card { padding: 30px; }
+        }
+
+        /* Enhanced Animations */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .floating {
+            animation: floating3D 4s ease-in-out infinite;
+        }
+
+        @keyframes floating3D {
+            0% { transform: translateY(0px) rotateZ(0deg); }
+            50% { transform: translateY(-15px) rotateZ(2deg); }
+            100% { transform: translateY(0px) rotateZ(0deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="animated-bg"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">ULS AMERICA</a>
+                <div class="leadership">
+                    <div class="leader floating">
+                        <div class="leader-name">Arash Akbari</div>
+                        <div class="leader-title">President & CEO</div>
+                    </div>
+                    <div class="leader floating">
+                        <div class="leader-name">Ali Akbari</div>
+                        <div class="leader-title">Co-Founder</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>AI & DIGITAL TRANSFORMATION ROADMAP</h1>
+                <p class="hero-subtitle">Comprehensive analysis and strategic recommendations to modernize ULS America's operations with cutting-edge AI technologies and digital marketing strategies used by industry leaders</p>
+                
+                <div class="cta-buttons">
+                    <a href="#crisis" class="cta-button">Explore Analysis</a>
+                    <a href="#solutions" class="cta-button cta-secondary">View Solutions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current Stats -->
+    <section class="stats">
+        <div class="container">
+            <h2 class="stats-title">ULS AMERICA CURRENT STATUS</h2>
+            <div class="stats-grid">
+                <div class="stat-item fade-in-up">
+                    <h3>100-200</h3>
+                    <p>Current Staff Size</p>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <h3>48</h3>
+                    <p>States Served</p>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <h3>2</h3>
+                    <p>Major Ports (LA/LB)</p>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <h3>0</h3>
+                    <p>AI Technologies Deployed</p>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <h3>20+</h3>
+                    <p>Missing Critical Technologies</p>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <h3>0</h3>
+                    <p>Digital Marketing Presence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Crisis Section -->
+    <section class="digital-crisis" id="crisis">
+        <div class="container">
+            <div class="crisis-content">
+                <h2 class="crisis-title">TECHNOLOGY & DIGITAL PRESENCE ANALYSIS</h2>
+                <p style="font-size: 1.6rem; color: #99ccff; margin-bottom: 50px; font-weight: 300;">While competitors advance with AI and digital strategies, ULS operates with traditional methods, creating significant operational and marketing gaps.</p>
+                
+                <div class="crisis-grid">
+                    <div class="crisis-card fade-in-up">
+                        <h3>🤖 AI Technology Gap</h3>
+                        <ul class="crisis-list">
+                            <li>No AI-powered dashcam systems (competitors achieve 86% safety improvement)</li>
+                            <li>No predictive maintenance (competitors reduce breakdowns by 40%)</li>
+                            <li>No AI load optimization (competitors cut empty miles by 30%)</li>
+                            <li>No document processing AI (competitors save 90% data entry time)</li>
+                            <li>No AI customer service (competitors handle 70% queries automatically)</li>
+                            <li>No predictive ETA systems (competitors achieve 39% accuracy improvement)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="crisis-card fade-in-up">
+                        <h3>📱 Digital Marketing Gap</h3>
+                        <ul class="crisis-list">
+                            <li>No SEO strategy (invisible in Google searches)</li>
+                            <li>No social media presence (competitors have thousands of followers)</li>
+                            <li>No content marketing or blog (competitors educate and attract customers)</li>
+                            <li>No lead generation system (missing potential customers)</li>
+                            <li>No online reputation management</li>
+                            <li>No digital advertising campaigns</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketing Crisis Section -->
+    <section class="marketing-crisis">
+        <div class="container">
+            <h2 class="section-title">DIGITAL MARKETING OPPORTUNITY ANALYSIS</h2>
+            <div class="marketing-grid">
+                <div class="marketing-card fade-in-up">
+                    <span class="marketing-icon">🔍</span>
+                    <h3>SEO OPPORTUNITY</h3>
+                    <ul class="marketing-problems">
+                        <li>Zero Google visibility for key logistics terms</li>
+                        <li>Competitors dominate "drayage Long Beach" searches</li>
+                        <li>No local SEO optimization</li>
+                        <li>Missing thousands of monthly organic visitors</li>
+                        <li>No Google My Business optimization</li>
+                        <li>Potential for significant traffic growth</li>
+                    </ul>
+                </div>
+                
+                <div class="marketing-card fade-in-up">
+                    <span class="marketing-icon">📱</span>
+                    <h3>SOCIAL MEDIA POTENTIAL</h3>
+                    <ul class="marketing-problems">
+                        <li>Zero LinkedIn presence (competitors have 10,000+ followers)</li>
+                        <li>No Facebook business page</li>
+                        <li>Missing industry networking opportunities</li>
+                        <li>No thought leadership content</li>
+                        <li>Invisible to potential employees</li>
+                        <li>No customer testimonials or success stories</li>
+                    </ul>
+                </div>
+                
+                <div class="marketing-card fade-in-up">
+                    <span class="marketing-icon">📝</span>
+                    <h3>CONTENT MARKETING OPPORTUNITY</h3>
+                    <ul class="marketing-problems">
+                        <li>No blog or educational content</li>
+                        <li>Competitors publish 2-3 articles weekly</li>
+                        <li>Missing industry authority status</li>
+                        <li>No lead magnets or free resources</li>
+                        <li>Zero email marketing campaigns</li>
+                        <li>No case studies showcasing expertise</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gap Analysis -->
+    <section class="gap-analysis" id="gap-analysis">
+        <div class="container">
+            <h2 class="section-title">TECHNOLOGY GAP ANALYSIS</h2>
+            <div class="gap-grid">
+                <div class="gap-card fade-in-up">
+                    <h3>🎤 Voice-Activated AI Assistants</h3>
+                    <p><span class="missing">CURRENT STATUS:</span> No hands-free operation systems</p>
+                    <p><span class="opportunity">OPPORTUNITY:</span> Enhanced driver safety, improved workflow efficiency</p>
+                    <p><strong>Industry Leaders:</strong> EzLogz EzChatAI, Automotive voice systems</p>
+                </div>
+                
+                <div class="gap-card fade-in-up">
+                    <h3>🏭 Container & Yard Management AI</h3>
+                    <p><span class="missing">CURRENT STATUS:</span> Manual container tracking and inventory</p>
+                    <p><span class="opportunity">OPPORTUNITY:</span> Real-time visibility, automated inventory management</p>
+                    <p><strong>Industry Leaders:</strong> ITS ConGlobal VeriStack, Camco automation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Solutions -->
+    <section class="ai-solutions" id="solutions">
+        <div class="container">
+            <h2 class="section-title">RECOMMENDED AI SOLUTION STACK</h2>
+            <div class="solutions-grid">
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">HIGH IMPACT</div>
+                    <h3>1. AI-Powered Safety & Dashcam System</h3>
+                    <ul class="features">
+                        <li>Real-time collision detection and driver alerts</li>
+                        <li>Driver behavior analysis and automated coaching</li>
+                        <li>Fraud reduction and driver exoneration capabilities</li>
+                        <li>86% success rate in preventing unsafe behaviors</li>
+                        <li>Integration with existing fleet management systems</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Industry Leaders:</strong> Knight-Swift deployed across 15,500 trucks, Motive reports 3-4x effectiveness over competitors
+                    </div>
+                </div>
+                
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">CRITICAL</div>
+                    <h3>2. AI Load-to-Vehicle Matcher</h3>
+                    <ul class="features">
+                        <li>Automated optimal load assignment algorithms</li>
+                        <li>Dynamic route optimization and planning</li>
+                        <li>Capacity utilization maximization</li>
+                        <li>Empty mile reduction by up to 30%</li>
+                        <li>Real-time traffic and weather integration</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Industry Leaders:</strong> J.B. Hunt 360 platform, Hub Group AI-enabled tracking, RoadOne S3 system
+                    </div>
+                </div>
+                
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">ESSENTIAL</div>
+                    <h3>3. Document Processing AI Engine</h3>
+                    <ul class="features">
+                        <li>Automated PDF/document data extraction</li>
+                        <li>OCR for container BIC codes and license plates</li>
+                        <li>Billing automation and invoice processing</li>
+                        <li>TMS integration for seamless workflows</li>
+                        <li>90% reduction in manual data entry</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Industry Leaders:</strong> Evans Network MasterMind platform, IMC SmartStacks, ai.bites container recognition
+                    </div>
+                </div>
+                
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">STRATEGIC</div>
+                    <h3>4. Predictive Maintenance AI</h3>
+                    <ul class="features">
+                        <li>Audio/vibration monitoring sensors</li>
+                        <li>Early failure detection algorithms</li>
+                        <li>Maintenance scheduling optimization</li>
+                        <li>Equipment life extension by 25-30%</li>
+                        <li>40% reduction in unexpected breakdowns</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Industry Leaders:</strong> NFI Industries robot deployment, TRAC Intermodal safety AI, Universal Logistics analytics
+                    </div>
+                </div>
+                
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">OPERATIONAL</div>
+                    <h3>5. AI Customer Service Agent</h3>
+                    <ul class="features">
+                        <li>24/7 automated status updates and queries</li>
+                        <li>Intelligent document sharing and retrieval</li>
+                        <li>Proactive issue notifications</li>
+                        <li>70% reduction in support tickets</li>
+                        <li>Multi-channel support (chat, email, SMS)</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Industry Leaders:</strong> Schneider AI assistants, STG digital platforms, containerport automation
+                    </div>
+                </div>
+                
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">EFFICIENCY</div>
+                    <h3>6. AI-Enhanced Navigation & ETA</h3>
+                    <ul class="features">
+                        <li>Dynamic route optimization for truck specifications</li>
+                        <li>Predictive ETA accuracy (39% improvement)</li>
+                        <li>Real-time traffic, weather, and construction updates</li>
+                        <li>Automated delay notifications to customers</li>
+                        <li>Integration with load planning systems</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Industry Leaders:</strong> Schneider ETAi system, Trucker Path AI, TruckMap GPS optimization
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Marketing Solutions -->
+    <section class="digital-marketing">
+        <div class="container">
+            <h2 class="section-title">DIGITAL MARKETING & SEO STRATEGY</h2>
+            <div class="solutions-grid">
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">VISIBILITY</div>
+                    <h3>1. SEO Domination Package</h3>
+                    <ul class="features">
+                        <li>Target 50+ high-value logistics keywords</li>
+                        <li>Local SEO for "drayage Long Beach" dominance</li>
+                        <li>Technical SEO optimization and site speed</li>
+                        <li>Google My Business optimization</li>
+                        <li>Competitor keyword analysis and targeting</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Expected Results:</strong> 300% increase in organic traffic, 500+ new monthly leads
+                    </div>
+                </div>
+                
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">AUTHORITY</div>
+                    <h3>2. Social Media Authority Building</h3>
+                    <ul class="features">
+                        <li>LinkedIn company page with daily content</li>
+                        <li>Facebook business presence and advertising</li>
+                        <li>Industry thought leadership campaigns</li>
+                        <li>Employee advocacy programs</li>
+                        <li>Customer success story amplification</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Competitor Analysis:</strong> DB Schenker (50K+ followers), CEVA Logistics (30K+ followers)
+                    </div>
+                </div>
+                
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">ENGAGEMENT</div>
+                    <h3>3. Content Marketing Engine</h3>
+                    <ul class="features">
+                        <li>Weekly blog posts on logistics trends</li>
+                        <li>Downloadable industry reports and guides</li>
+                        <li>Video testimonials and case studies</li>
+                        <li>Email marketing automation sequences</li>
+                        <li>Webinar series for customer education</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Content Strategy:</strong> Position ULS as the leading drayage expert in Southern California
+                    </div>
+                </div>
+                
+                <div class="solution-card fade-in-up">
+                    <div class="roi-badge">CONVERSION</div>
+                    <h3>4. Lead Generation System</h3>
+                    <ul class="features">
+                        <li>AI-powered website chat and quote system</li>
+                        <li>Landing pages for different service lines</li>
+                        <li>Google Ads campaigns for immediate visibility</li>
+                        <li>Retargeting campaigns for website visitors</li>
+                        <li>CRM integration for lead nurturing</li>
+                    </ul>
+                    <div class="competitor-note">
+                        <strong>Expected Results:</strong> 400% increase in qualified leads, 50% shorter sales cycles
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitor Comparison -->
+    <section class="competitor-comparison">
+        <div class="container">
+            <h2 class="section-title">COMPETITIVE ANALYSIS: ULS VS INDUSTRY LEADERS</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Technology/Feature</th>
+                            <th>J.B. Hunt</th>
+                            <th>Hub Group</th>
+                            <th>Schneider</th>
+                            <th>Knight-Swift</th>
+                            <th>ULS America</th>
+                            <th>Impact Assessment</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>AI-Powered Dashcams</td>
+                            <td class="has-feature">✓ Deployed</td>
+                            <td class="has-feature">✓ GPS + AI</td>
+                            <td class="has-feature">✓ Advanced</td>
+                            <td class="has-feature">✓ 15,500 trucks</td>
+                            <td class="no-feature company-highlight">○ Not Implemented</td>
+                            <td>Higher insurance costs, safety gaps</td>
+                        </tr>
+                        <tr>
+                            <td>Predictive ETA Systems</td>
+                            <td class="has-feature">✓ ML-powered</td>
+                            <td class="has-feature">✓ AI-enabled</td>
+                            <td class="has-feature">✓ ETAi (39% improvement)</td>
+                            <td class="has-feature">✓ Analytics</td>
+                            <td class="no-feature company-highlight">○ Basic Tracking</td>
+                            <td>Customer satisfaction gaps</td>
+                        </tr>
+                        <tr>
+                            <td>Load Optimization AI</td>
+                            <td class="has-feature">✓ J.B. Hunt 360</td>
+                            <td class="has-feature">✓ Automated</td>
+                            <td class="has-feature">✓ AI routing</td>
+                            <td class="has-feature">✓ Optimization</td>
+                            <td class="no-feature company-highlight">○ Manual Process</td>
+                            <td>30% higher operational costs</td>
+                        </tr>
+                        <tr>
+                            <td>Document Processing AI</td>
+                            <td class="has-feature">✓ Automated</td>
+                            <td class="has-feature">✓ Integrated</td>
+                            <td class="has-feature">✓ AI parsing</td>
+                            <td class="has-feature">✓ Digital workflows</td>
+                            <td class="no-feature company-highlight">○ Manual Entry</td>
+                            <td>Processing delays, errors</td>
+                        </tr>
+                        <tr>
+                            <td>Customer Service AI</td>
+                            <td class="has-feature">✓ 24/7 bots</td>
+                            <td class="has-feature">✓ Automated</td>
+                            <td class="has-feature">✓ AI assistants</td>
+                            <td class="has-feature">✓ Smart systems</td>
+                            <td class="no-feature company-highlight">○ Human Only</td>
+                            <td>Higher support costs</td>
+                        </tr>
+                        <tr>
+                            <td>Social Media Presence</td>
+                            <td class="has-feature">✓ 100K+ followers</td>
+                            <td class="has-feature">✓ 50K+ followers</td>
+                            <td class="has-feature">✓ 75K+ followers</td>
+                            <td class="has-feature">✓ 60K+ followers</td>
+                            <td class="no-feature company-highlight">○ No Presence</td>
+                            <td>Zero brand awareness</td>
+                        </tr>
+                        <tr>
+                            <td>SEO & Content Marketing</td>
+                            <td class="has-feature">✓ Weekly posts</td>
+                            <td class="has-feature">✓ Industry authority</td>
+                            <td class="has-feature">✓ Thought leadership</td>
+                            <td class="has-feature">✓ Educational content</td>
+                            <td class="no-feature company-highlight">○ No Strategy</td>
+                            <td>Invisible in search results</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementation Strategy -->
+    <section class="implementation-strategy">
+        <div class="container">
+            <h2 class="section-title">IMPLEMENTATION STRATEGY OVERVIEW</h2>
+            <div class="strategy-grid">
+                <div class="strategy-card fade-in-up">
+                    <h3>Phase 1: Foundation</h3>
+                    <div class="strategy-priority">CRITICAL</div>
+                    <div class="strategy-period">First 90 Days</div>
+                    <ul class="strategy-features">
+                        <li>AI Dashcam System (Fleet-wide deployment)</li>
+                        <li>Document Processing AI Integration</li>
+                        <li>Professional Website & SEO Foundation</li>
+                        <li>Social Media Presence Launch</li>
+                        <li>Basic TMS AI Enhancement</li>
+                    </ul>
+                </div>
+                
+                <div class="strategy-card fade-in-up">
+                    <h3>Phase 2: Expansion</h3>
+                    <div class="strategy-priority">ESSENTIAL</div>
+                    <div class="strategy-period">Days 90-180</div>
+                    <ul class="strategy-features">
+                        <li>Load Optimization AI Platform</li>
+                        <li>Predictive Maintenance Sensors</li>
+                        <li>Advanced SEO & Content Marketing</li>
+                        <li>Customer Service AI Bot</li>
+                        <li>Voice-Activated Driver Systems</li>
+                    </ul>
+                </div>
+                
+                <div class="strategy-card fade-in-up">
+                    <h3>Phase 3: Dominance</h3>
+                    <div class="strategy-priority">STRATEGIC</div>
+                    <div class="strategy-period">Days 180-365</div>
+                    <ul class="strategy-features">
+                        <li>Full Fleet AI Integration</li>
+                        <li>Container Yard AI Vision Systems</li>
+                        <li>Complete Marketing Automation</li>
+                        <li>Industry Leadership Platform</li>
+                        <li>Advanced Analytics Dashboard</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 80px;">
+                <div style="background: linear-gradient(45deg, #0066cc, #0080ff); color: white; padding: 60px; border-radius: 30px; display: inline-block; border: 4px solid #ffffff; box-shadow: 0 0 50px rgba(0, 102, 204, 0.6); transform: perspective(1000px) rotateX(5deg);">
+                    <h3 style="font-size: 3.5rem; margin-bottom: 30px; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">COMPREHENSIVE TRANSFORMATION</h3>
+                    <div style="font-size: 2.8rem; font-weight: 900; margin-bottom: 25px;">COMPLETE AI & DIGITAL OVERHAUL</div>
+                    <div style="font-size: 1.8rem; margin-bottom: 20px;">Operational Efficiency: 300%+ Improvement</div>
+                    <div style="font-size: 1.8rem; margin-bottom: 20px;">Customer Satisfaction: 400%+ Enhancement</div>
+                    <div style="font-size: 2rem; font-weight: bold;">COMPETITIVE ADVANTAGE: INDUSTRY LEADERSHIP</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementation Timeline -->
+    <section class="timeline" id="timeline">
+        <div class="container">
+            <h2 class="section-title">90-DAY RAPID TRANSFORMATION ROADMAP</h2>
+            
+            <div class="timeline-item fade-in-up">
+                <div class="timeline-marker">1</div>
+                <div class="timeline-content">
+                    <h3>Days 1-30: Foundation Phase</h3>
+                    <p><strong>AI Technology Implementation:</strong> Deploy AI-powered dashcam system across entire fleet, implement document processing AI for billing automation, set up predictive maintenance sensors on critical equipment.
+                    <br><br><strong>Digital Presence Launch:</strong> Launch professional website with SEO optimization, create Google My Business profile, establish LinkedIn and Facebook business pages, begin content marketing strategy.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item fade-in-up">
+                <div class="timeline-marker">2</div>
+                <div class="timeline-content">
+                    <h3>Days 31-60: Expansion Phase</h3>
+                    <p><strong>Smart Operations:</strong> Launch AI load-to-vehicle matching system, deploy predictive ETA technology, integrate AI customer service chatbot with existing TMS platform.
+                    <br><br><strong>Marketing Acceleration:</strong> Execute comprehensive SEO campaign targeting 50+ logistics keywords, launch social media advertising, implement weekly blog content, activate lead generation system.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item fade-in-up">
+                <div class="timeline-marker">3</div>
+                <div class="timeline-content">
+                    <h3>Days 61-90: Leadership Phase</h3>
+                    <p><strong>Advanced AI Integration:</strong> Implement voice-activated AI assistants for drivers, deploy container/yard management computer vision, launch comprehensive AI analytics dashboard.
+                    <br><br><strong>Industry Authority:</strong> Establish thought leadership through webinars and industry speaking, launch customer success story campaigns, achieve top rankings for target keywords, position as innovation leader.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div style="background: linear-gradient(45deg, #0066cc, #0080ff); color: white; padding: 60px; border-radius: 25px; margin-bottom: 80px; border: 4px solid #ffffff; box-shadow: 0 0 50px rgba(0, 102, 204, 0.6); text-align: center; transform: perspective(1000px) rotateX(5deg);">
+                <h3 style="font-size: 3rem; margin-bottom: 25px; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">TRANSFORMATION OPPORTUNITY AWAITS</h3>
+                <p style="font-size: 1.5rem; margin-bottom: 30px; opacity: 0.9;">ULS America has the opportunity to leapfrog competitors by implementing cutting-edge AI technologies and comprehensive digital marketing strategies. The roadmap is clear, the solutions are proven, and the time for action is now.</p>
+                <div style="font-size: 1.3rem; font-weight: bold;">Ready to lead the logistics industry into the future?</div>
+            </div>
+            
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Leadership Team</h4>
+                    <p><strong>Arash Akbari</strong><br>President & CEO</p>
+                    <p><strong>Ali Akbari</strong><br>Co-Founder</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Current Operations</h4>
+                    <p>Long Beach, California</p>
+                    <p>Serving Ports of LA & LB</p>
+                    <p>100-200 Employees</p>
+                    <p>48 States Coverage</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Core Services</h4>
+                    <ul>
+                        <li>Container Drayage</li>
+                        <li>Warehousing & Storage</li>
+                        <li>Transloading Services</li>
+                        <li>Yard Management</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Transformation Priorities</h4>
+                    <ul>
+                        <li>AI Safety & Dashcam Systems</li>
+                        <li>Predictive Maintenance</li>
+                        <li>Load Optimization AI</li>
+                        <li>SEO & Digital Marketing</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="border-top: 3px solid #0066cc; padding-top: 50px; margin-top: 80px; position: relative; z-index: 2;">
+                <p style="font-size: 1.2rem; color: #99ccff; line-height: 1.6; text-align: center;">&copy; 2025 ULS America AI & Digital Transformation Analysis. This comprehensive report reveals critical technology and marketing opportunities, providing actionable solutions for immediate competitive advantage in the logistics industry.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Enhanced Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Enhanced interactive effects for 3D cards
+        document.querySelectorAll('.gap-card, .solution-card, .strategy-card, .crisis-card, .marketing-card, .stat-item').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(-20px) scale(1.03)';
+                this.style.transition = 'all 0.4s ease';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                // Reset to original transform based on card type
+                if (this.classList.contains('gap-card')) {
+                    this.style.transform = 'perspective(1000px) rotateX(8deg) rotateY(3deg)';
+                } else if (this.classList.contains('solution-card')) {
+                    this.style.transform = 'perspective(1000px) rotateX(8deg) rotateY(-3deg)';
+                } else if (this.classList.contains('stat-item')) {
+                    this.style.transform = 'perspective(1000px) rotateY(5deg) rotateX(5deg)';
+                } else if (this.classList.contains('strategy-card')) {
+                    this.style.transform = 'perspective(1000px) rotateX(10deg) rotateY(5deg)';
+                } else if (this.classList.contains('crisis-card')) {
+                    this.style.transform = 'perspective(1000px) rotateY(5deg) rotateX(5deg)';
+                } else if (this.classList.contains('marketing-card')) {
+                    this.style.transform = 'perspective(1000px) rotateX(10deg) rotateY(5deg)';
+                } else {
+                    this.style.transform = 'perspective(1000px) rotateX(10deg) rotateY(5deg)';
+                }
+            });
+        });
+
+        // Enhanced parallax scrolling effect
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            
+            // Update background animations based on scroll
+            document.documentElement.style.setProperty('--scroll-y', scrolled + 'px');
+        });
+
+        // Dynamic color shifting for headers
+        const headers = document.querySelectorAll('.section-title, .crisis-title, .stats-title');
+        let colorIndex = 0;
+        const colors = ['#0066cc', '#0080ff', '#0099ff', '#00ccff'];
+        
+        setInterval(() => {
+            headers.forEach((header, index) => {
+                if (!header.style.color || header.style.color.includes('rgb')) {
+                    header.style.color = colors[(colorIndex + index) % colors.length];
+                }
+            });
+            colorIndex = (colorIndex + 1) % colors.length;
+        }, 3000);
+
+        // Add dynamic glow effects to important elements
+        const glowElements = document.querySelectorAll('.logo, .cta-button, .roi-badge, .strategy-priority');
+        setInterval(() => {
+            glowElements.forEach(el => {
+                const currentBoxShadow = getComputedStyle(el).boxShadow;
+                if (!currentBoxShadow.includes('rgb')) {
+                    el.style.filter = `drop-shadow(0 0 15px rgba(0, 102, 204, ${0.3 + Math.random() * 0.4}))`;
+                    setTimeout(() => {
+                        el.style.filter = 'drop-shadow(0 0 10px rgba(0, 102, 204, 0.3))';
+                    }, 1000);
+                }
+            });
+        }, 4000);
+    </script>
+</body>
+</html>up">
+                    <h3>🤖 AI-Powered ELD & Driver Apps</h3>
+                    <p><span class="missing">CURRENT STATUS:</span> Traditional ELD systems without AI enhancement</p>
+                    <p><span class="opportunity">OPPORTUNITY:</span> 86% improvement in driver safety alerts, predictive analytics capability</p>
+                    <p><strong>Industry Leaders:</strong> Motive, EzLogz, TruckX with AI integration</p>
+                </div>
+                
+                <div class="gap-card fade-in-up">
+                    <h3>📹 AI Safety & Dashcam Systems</h3>
+                    <p><span class="missing">CURRENT STATUS:</span> No computer vision or collision detection systems</p>
+                    <p><span class="opportunity">OPPORTUNITY:</span> 3-4x more effective than basic systems, fraud reduction capability</p>
+                    <p><strong>Industry Leaders:</strong> Knight-Swift (15,500 trucks), Verizon Connect, FleetUp</p>
+                </div>
+                
+                <div class="gap-card fade-in-up">
+                    <h3>🧠 AI Load Matching & Optimization</h3>
+                    <p><span class="missing">CURRENT STATUS:</span> Manual load assignment and route planning</p>
+                    <p><span class="opportunity">OPPORTUNITY:</span> 30% reduction in empty miles, automated capacity optimization</p>
+                    <p><strong>Industry Leaders:</strong> J.B. Hunt 360, Hub Group, RoadOne platforms</p>
+                </div>
+                
+                <div class="gap-card fade-in-up">
+                    <h3>📄 Document Processing AI</h3>
+                    <p><span class="missing">CURRENT STATUS:</span> Manual data entry and document processing</p>
+                    <p><span class="opportunity">OPPORTUNITY:</span> 90% reduction in manual data entry, automated billing</p>
+                    <p><strong>Industry Leaders:</strong> Evans Network, IMC Companies, ai.bites OCR</p>
+                </div>
+                
+                <div class="gap-card fade-in-up">
+                    <h3>🎯 Predictive Maintenance</h3>
+                    <p><span class="missing">CURRENT STATUS:</span> Reactive maintenance approach</p>
+                    <p><span class="opportunity">OPPORTUNITY:</span> 40% reduction in unexpected breakdowns</p>
+                    <p><strong>Industry Leaders:</strong> NFI Industries, TRAC Intermodal, Universal Logistics</p>
+                </div>
+                
+                <div class="gap-card fade-in-up">
+                    <h3>💬 AI Customer Service</h3>
+                    <p><span class="missing">CURRENT STATUS:</span> Manual customer support processes</p>
+                    <p><span class="opportunity">OPPORTUNITY:</span> 70% reduction in support tickets, 24/7 availability</p>
+                    <p><strong>Industry Leaders:</strong> Schneider, STG Logistics, ContainerPort Group</p>
+                </div>
+                
+                <div class="gap-card fade-in-
